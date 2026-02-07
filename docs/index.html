@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Office Hours Tracker - Track your work hours via SMS, Telegram, or HTTP API">
+    <title>Office Hours Tracker - Work Hour Tracking Service</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .cta:hover {
+            background: #2980b9;
+        }
+
+        .content {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .how-it-works {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        .how-it-works ol {
+            margin-left: 20px;
+            margin-top: 15px;
+        }
+
+        .how-it-works li {
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #7f8c8d;
+        }
+
+        .links {
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: #3498db;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        code {
+            background: #ecf0f1;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .example {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Office Hours Tracker</h1>
+            <p class="tagline">Track your work hours via SMS, Telegram, or HTTP API</p>
+            <a href="https://github.com/CyberSnek/office-hours-tracker" class="cta">View on GitHub</a>
+        </header>
+
+        <div class="content">
+            <h2>What is Office Hours Tracker?</h2>
+            <p>
+                Office Hours Tracker is a personal productivity tool that helps you track your work hours
+                through simple text messages. Get real-time guidance on meeting your hour targets with
+                AI-powered natural language understanding.
+            </p>
+
+            <ul class="feature-list">
+                <li>Simple text commands: "arrived", "leaving", "9am-2pm"</li>
+                <li>Rolling 8-week average calculations</li>
+                <li>Personalized guidance and recommendations</li>
+                <li>Exempt day tracking (sick days, PTO, out of office)</li>
+                <li>Multiple platforms: SMS, Telegram, iOS Shortcuts</li>
+                <li>Privacy-focused with automatic data deletion</li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h2>How to Get Started</h2>
+
+            <div class="how-it-works">
+                <strong>Step 1: Initial Contact</strong>
+                <p>Text any message to the service phone number or start a conversation with our Telegram bot.</p>
+
+                <strong>Step 2: Consent</strong>
+                <p>You'll receive a consent request explaining what data we collect and how it's used. Reply <code>YES</code> to begin.</p>
+
+                <strong>Step 3: Start Tracking</strong>
+                <p>Begin logging your hours with simple commands:</p>
+
+                <div class="example">
+                    <div>You: "arrived"</div>
+                    <div>Bot: ✓ Logged arrival at 9:15 AM...</div>
+                    <br>
+                    <div>You: "leaving"</div>
+                    <div>Bot: ✓ Logged 4.5 hrs today...</div>
+                    <br>
+                    <div>You: "status"</div>
+                    <div>Bot: 📊 Your 8-week average: 4.2 hrs/day...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <h2>Privacy & Security</h2>
+            <p>
+                Your privacy is our priority. All data is encrypted at rest and in transit. You control
+                your data and can delete everything at any time by texting <code>STOP</code>.
+            </p>
+
+            <ul class="feature-list">
+                <li>No data sharing with third parties for marketing</li>
+                <li>Automatic deletion after 90 days of inactivity</li>
+                <li>Phone numbers redacted before third-party processing</li>
+                <li>Explicit consent required before tracking begins</li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h2>Open Source</h2>
+            <p>
+                Office Hours Tracker is open source and available on GitHub. The code is licensed under
+                the MIT License, allowing you to review, modify, and self-host the service.
+            </p>
+            <a href="https://github.com/CyberSnek/office-hours-tracker" class="cta">View Source Code</a>
+        </div>
+
+        <footer>
+            <div class="links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="https://github.com/CyberSnek/office-hours-tracker/issues">Support</a>
+                <a href="https://github.com/CyberSnek/office-hours-tracker">GitHub</a>
+            </div>
+            <p style="margin-top: 20px;">
+                Built with Python, AWS Lambda, DynamoDB, and Claude AI<br>
+                © 2026 Office Hours Tracker
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
